@@ -23,7 +23,11 @@ features
 			skin_console {org 'splent-io', package 'splent_feature_skin_console'}
 			node_monitor {org 'splent-io', package 'splent_feature_node_monitor'}
 			file_manager {org 'splent-io', package 'splent_feature_file_manager'}
+			lab_sessions {org 'splent-io', package 'splent_feature_lab_sessions'}
 constraints
+	lab_sessions => auth
+	lab_sessions => lab_storage
+	lab_sessions => reservations
 	file_manager => auth
 	node_monitor => auth
 	node_monitor => reservations
