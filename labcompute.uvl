@@ -1,0 +1,45 @@
+features
+	labcompute
+		mandatory
+			auth {org 'splent-io', package 'splent_feature_auth'}
+			public {org 'splent-io', package 'splent_feature_public'}
+			theme {org 'splent-io', package 'splent_feature_theme'}
+			settings {org 'splent-io', package 'splent_feature_settings'}
+			session_type
+				alternative
+					session_filesystem {org 'splent-io', package 'splent_feature_session_filesystem'}
+					session_redis {org 'splent-io', package 'splent_feature_session_redis'}
+		optional
+			redis {org 'splent-io', package 'splent_feature_redis'}
+			signup {org 'splent-io', package 'splent_feature_signup'}
+			admin {org 'splent-io', package 'splent_feature_admin'}
+			mail {org 'splent-io', package 'splent_feature_mail'}
+			confirmemail {org 'splent-io', package 'splent_feature_confirmemail'}
+			reset {org 'splent-io', package 'splent_feature_reset'}
+			account_approval {org 'splent-io', package 'splent_feature_account_approval'}
+			reservations {org 'splent-io', package 'splent_feature_reservations'}
+			model_memory {org 'splent-io', package 'splent_feature_model_memory'}
+			lab_storage {org 'splent-io', package 'splent_feature_lab_storage'}
+			skin_console {org 'splent-io', package 'splent_feature_skin_console'}
+			node_monitor {org 'splent-io', package 'splent_feature_node_monitor'}
+constraints
+	node_monitor => auth
+	node_monitor => reservations
+	skin_console => theme
+	public => theme
+	theme => settings
+	session_redis => redis
+	signup => auth
+	admin => auth
+	confirmemail => mail
+	confirmemail => auth
+	reset => mail
+	reset => auth
+	account_approval => auth
+	account_approval => signup
+	reservations => auth
+	model_memory => reservations
+	lab_storage => account_approval
+	lab_storage => auth
+	mail => auth
+	model_memory => auth
