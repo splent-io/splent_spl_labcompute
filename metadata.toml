@@ -4,7 +4,7 @@ description = "Reserva de recursos de cómputo compartidos de un laboratorio (se
 
 [spl.uvl]
 mirror = "uvlhub.io"
-doi = "10.5281/zenodo.24206135"
+doi = "10.5281/zenodo.24500838"
 concept_doi = "10.5281/zenodo.24204436"
-version = "2"
+version = "3"
 file = "labcompute.uvl"
