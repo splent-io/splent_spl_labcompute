@@ -28,7 +28,12 @@ features
 			autodeploy {org 'splent-io', package 'splent_feature_autodeploy'}
 			apikeys {org 'splent-io', package 'splent_feature_apikeys'}
 			mcp {org 'splent-io', package 'splent_feature_mcp'}
+			workgroups {org 'splent-io', package 'splent_feature_workgroups'}
+			lab_groups {org 'splent-io', package 'splent_feature_lab_groups'}
 constraints
+	lab_groups => workgroups
+	lab_groups => lab_sessions
+	workgroups => auth
 	mcp => apikeys
 	mcp => auth
 	apikeys => auth
