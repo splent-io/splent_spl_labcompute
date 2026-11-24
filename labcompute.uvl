@@ -26,7 +26,12 @@ features
 			lab_sessions {org 'splent-io', package 'splent_feature_lab_sessions'}
 			alerts {org 'splent-io', package 'splent_feature_alerts'}
 			autodeploy {org 'splent-io', package 'splent_feature_autodeploy'}
+			apikeys {org 'splent-io', package 'splent_feature_apikeys'}
+			mcp {org 'splent-io', package 'splent_feature_mcp'}
 constraints
+	mcp => apikeys
+	mcp => auth
+	apikeys => auth
 	alerts => reservations
 	autodeploy => admin
 	lab_sessions => auth
