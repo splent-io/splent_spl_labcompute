@@ -33,6 +33,8 @@ features
 constraints
 	lab_groups => workgroups
 	lab_groups => lab_sessions
+	lab_groups => reservations
+	lab_groups => auth
 	workgroups => auth
 	mcp => apikeys
 	mcp => auth
