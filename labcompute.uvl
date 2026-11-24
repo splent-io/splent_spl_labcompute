@@ -24,7 +24,11 @@ features
 			node_monitor {org 'splent-io', package 'splent_feature_node_monitor'}
 			file_manager {org 'splent-io', package 'splent_feature_file_manager'}
 			lab_sessions {org 'splent-io', package 'splent_feature_lab_sessions'}
+			alerts {org 'splent-io', package 'splent_feature_alerts'}
+			autodeploy {org 'splent-io', package 'splent_feature_autodeploy'}
 constraints
+	alerts => reservations
+	autodeploy => admin
 	lab_sessions => auth
 	lab_sessions => lab_storage
 	lab_sessions => reservations
