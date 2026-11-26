@@ -30,7 +30,11 @@ features
 			mcp {org 'splent-io', package 'splent_feature_mcp'}
 			workgroups {org 'splent-io', package 'splent_feature_workgroups'}
 			lab_groups {org 'splent-io', package 'splent_feature_lab_groups'}
+			lab_vscode {org 'splent-io', package 'splent_feature_lab_vscode'}
 constraints
+	lab_vscode => lab_sessions
+	lab_vscode => reservations
+	lab_vscode => auth
 	lab_groups => workgroups
 	lab_groups => lab_sessions
 	lab_groups => reservations
