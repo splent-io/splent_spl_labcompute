@@ -1,6 +1,7 @@
 [spl]
 name = "labcompute"
 description = "Reserva de recursos de cómputo compartidos de un laboratorio (servidores, GPU): cuentas con aprobación, calendario de reservas por franjas, estimación de memoria de modelos y almacén con cuotas"
+owner = "drorganvidez"
 
 [spl.uvl]
 mirror = "uvlhub.io"
