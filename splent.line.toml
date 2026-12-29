@@ -1,0 +1,183 @@
+# Written by splent spl:release. The same in every product of the line.
+
+[line]
+name = "labcompute"
+version = "1.0.0"
+date = "2026-12-29"
+repository = "splent-io/splent_spl_labcompute"
+
+[model]
+mirror = "uvlhub.io"
+doi = "10.5281/zenodo.24571267"
+concept_doi = "10.5281/zenodo.24204436"
+version = "6"
+file = "labcompute.uvl"
+
+[runtime]
+gunicorn = ">=23,<24"
+splent_framework = "1.46.0"
+splent_cli = "1.85.0"
+
+[features.auth]
+package = "splent_io/splent_feature_auth"
+version = "v1.30.1"
+always = true
+
+[features.confirmemail]
+package = "splent_io/splent_feature_confirmemail"
+version = "v2.5.0"
+needs = [
+    "mail",
+]
+
+[features.redis]
+package = "splent_io/splent_feature_redis"
+version = "v1.7.1"
+
+[features.session_redis]
+package = "splent_io/splent_feature_session_redis"
+version = "v1.3.1"
+needs = [
+    "redis",
+]
+
+[features.public]
+package = "splent_io/splent_feature_public"
+version = "v1.13.0"
+always = true
+
+[features.theme]
+package = "splent_io/splent_feature_theme"
+version = "v0.19.0"
+always = true
+
+[features.settings]
+package = "splent_io/splent_feature_settings"
+version = "v0.9.0"
+always = true
+
+[features.session_filesystem]
+package = "splent_io/splent_feature_session_filesystem"
+version = "v1.3.1"
+
+[features.signup]
+package = "splent_io/splent_feature_signup"
+version = "v0.7.0"
+
+[features.admin]
+package = "splent_io/splent_feature_admin"
+version = "v1.11.1"
+
+[features.account_approval]
+package = "splent_io/splent_feature_account_approval"
+version = "v0.2.1"
+needs = [
+    "signup",
+]
+
+[features.reservations]
+package = "splent_io/splent_feature_reservations"
+version = "v0.4.0"
+
+[features.model_memory]
+package = "splent_io/splent_feature_model_memory"
+version = "v0.1.8"
+needs = [
+    "reservations",
+]
+
+[features.lab_storage]
+package = "splent_io/splent_feature_lab_storage"
+version = "v0.3.3"
+needs = [
+    "account_approval",
+    "signup",
+]
+
+[features.skin_console]
+package = "splent_io/splent_feature_skin_console"
+version = "v0.1.2"
+
+[features.node_monitor]
+package = "splent_io/splent_feature_node_monitor"
+version = "v0.1.6"
+needs = [
+    "reservations",
+]
+
+[features.file_manager]
+package = "splent_io/splent_feature_file_manager"
+version = "v0.1.6"
+
+[features.lab_sessions]
+package = "splent_io/splent_feature_lab_sessions"
+version = "v0.4.0"
+needs = [
+    "account_approval",
+    "lab_storage",
+    "reservations",
+    "signup",
+]
+
+[features.mail]
+package = "splent_io/splent_feature_mail"
+version = "v1.10.1"
+
+[features.alerts]
+package = "splent_io/splent_feature_alerts"
+version = "v0.1.5"
+needs = [
+    "reservations",
+]
+
+[features.autodeploy]
+package = "splent_io/splent_feature_autodeploy"
+version = "v0.6.0"
+needs = [
+    "admin",
+]
+
+[features.apikeys]
+package = "splent_io/splent_feature_apikeys"
+version = "v0.15.0"
+
+[features.mcp]
+package = "splent_io/splent_feature_mcp"
+version = "v0.1.3"
+needs = [
+    "apikeys",
+]
+
+[features.reset]
+package = "splent_io/splent_feature_reset"
+version = "v2.6.0"
+needs = [
+    "mail",
+]
+
+[features.workgroups]
+package = "splent_io/splent_feature_workgroups"
+version = "v0.2.2"
+
+[features.lab_groups]
+package = "splent_io/splent_feature_lab_groups"
+version = "v0.1.1"
+needs = [
+    "account_approval",
+    "lab_sessions",
+    "lab_storage",
+    "reservations",
+    "signup",
+    "workgroups",
+]
+
+[features.lab_vscode]
+package = "splent_io/splent_feature_lab_vscode"
+version = "v0.1.0"
+needs = [
+    "account_approval",
+    "lab_sessions",
+    "lab_storage",
+    "reservations",
+    "signup",
+]
