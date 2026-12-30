@@ -1,0 +1,46 @@
+# Written by splent spl:release --publish. What it tested last, and what stays out.
+
+date = "2026-12-30"
+
+[tried.model]
+mirror = "uvlhub.io"
+doi = "10.5281/zenodo.24571267"
+concept_doi = "10.5281/zenodo.24204436"
+version = "6"
+file = "labcompute.uvl"
+
+[tried.runtime]
+gunicorn = ">=23,<24"
+splent_framework = "1.49.0"
+splent_cli = "1.98.0"
+
+[tried.features]
+auth = "v1.31.0"
+confirmemail = "v2.5.1"
+redis = "v1.7.2"
+session_redis = "v1.3.1"
+public = "v1.13.1"
+theme = "v0.20.1"
+settings = "v0.9.1"
+session_filesystem = "v1.3.2"
+signup = "v0.8.0"
+admin = "v1.11.2"
+account_approval = "v0.2.1"
+reservations = "v0.4.2"
+model_memory = "v0.1.8"
+lab_storage = "v0.3.3"
+skin_console = "v0.1.2"
+node_monitor = "v0.1.7"
+file_manager = "v0.1.6"
+lab_sessions = "v0.4.1"
+mail = "v1.10.2"
+alerts = "v0.1.5"
+autodeploy = "v0.6.1"
+apikeys = "v0.15.1"
+mcp = "v0.1.3"
+reset = "v2.7.0"
+workgroups = "v0.2.2"
+lab_groups = "v0.1.1"
+lab_vscode = "v0.1.0"
+
+[held]
