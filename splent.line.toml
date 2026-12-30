@@ -2,7 +2,7 @@
 
 [line]
 name = "labcompute"
-version = "1.1.2"
+version = "1.2.0"
 date = "2026-12-30"
 repository = "splent-io/splent_spl_labcompute"
 
@@ -15,12 +15,12 @@ file = "labcompute.uvl"
 
 [runtime]
 gunicorn = ">=23,<24"
-splent_framework = "1.47.0"
-splent_cli = "1.96.2"
+splent_framework = "1.49.0"
+splent_cli = "1.98.0"
 
 [features.auth]
 package = "splent_io/splent_feature_auth"
-version = "v1.30.2"
+version = "v1.31.0"
 always = true
 
 [features.confirmemail]
@@ -62,7 +62,7 @@ version = "v1.3.2"
 
 [features.signup]
 package = "splent_io/splent_feature_signup"
-version = "v0.7.1"
+version = "v0.8.0"
 
 [features.admin]
 package = "splent_io/splent_feature_admin"
@@ -150,7 +150,7 @@ needs = [
 
 [features.reset]
 package = "splent_io/splent_feature_reset"
-version = "v2.6.1"
+version = "v2.7.0"
 needs = [
     "mail",
 ]
