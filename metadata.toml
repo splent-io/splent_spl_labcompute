@@ -1,6 +1,6 @@
 [spl]
 name = "labcompute"
-description = "Reserva de recursos de cómputo compartidos de un laboratorio (servidores, GPU): cuentas con aprobación, calendario de reservas por franjas, estimación de memoria de modelos y almacén con cuotas"
+description = "Shared computing resources of a laboratory (servers, GPUs): accounts with approval, a calendar of bookings by time slot, memory estimates for models and storage with quotas"
 owner = "drorganvidez"
 
 [spl.uvl]
